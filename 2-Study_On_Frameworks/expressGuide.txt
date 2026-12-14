@@ -1,0 +1,7 @@
+Express is just a framework on the node.js . Hnece we have to just import the express and we are goood  to go . 
+
+We need to initialise the node.js 
+
+        "npm init -y" 
+
+in the built in terminal . 
