@@ -13,3 +13,40 @@ in the command prompt just type
 
 
 Once the node.js is insatlled , you are4 now rewady to run the javascript in the PC
+
+
+Express is just a framework on the node.js . Hnece we have to just import the express and we are goood  to go . 
+
+We need to initialise the node.js 
+
+        "npm init -y" 
+
+in the built in terminal . 
+
+For installing the React , we have to use the vite . 
+
+   "npm create vite@latest"
+
+   "npm create vite@latest my-react-app -- --template react"
+
+Once the react app is crerated , you run the app using 
+     "npm run dev"
+
+The react will run on the VITE ready
+
+Local: http://localhost:5173/ 
+
+
+The angular can be eaily set up for the project by Angular CLI option 
+
+   "npm install -g @angular/cli"
+
+ To verify  the Angular installed . 
+    "ng version"
+
+
+To install mongoDb server  , we have to install it for the community edition.
+
+Once the mongoDb server is installed , we have to restart the PC to start the server. 
+
+To install the mongodb GUI , we can either install the mongodb compass or atlas.
