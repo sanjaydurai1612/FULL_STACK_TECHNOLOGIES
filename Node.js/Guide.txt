@@ -1,0 +1,15 @@
+Node is the runtime environment for the javascript created by Ryan Dalh in 2004 . 
+
+ To install the node in windows , The powershell command is 
+
+    "winget install OpenJS.NodeJS.LTS"
+
+
+To verify the download is complete , 
+in the command prompt just type 
+
+   "node" 
+   "node --version" 
+
+
+Once the node.js is insatlled , you are4 now rewady to run the javascript in the PC
