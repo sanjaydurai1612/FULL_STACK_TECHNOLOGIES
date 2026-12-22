@@ -30,7 +30,7 @@
     <section id="add-section">
 
         <div id="add-section-head">
-           <h1> Add Student</h1>
+           <h1> Add Student Record</h1>
         </div>
 
         <br>
@@ -77,7 +77,170 @@
 
 
 
+    <!-- Search section -->
+    <section id="search-section">
+        <br>
+        <div id="search-section-head">
+              <h1>
+                <!-- Search Section -->
+
+                delete-section-button
+              </h1>
+        </div>
+        <br>
+        <p>
+            In this section , you can search for the student
+        </p>
+       <br> 
+        <div id="search-section-search">
+                 <input type="search" placeholder="search..." id="search-section-input">
+        </div>
+        <br>
+
+      <div id="search-section-display">  
+        <!-- This is for the display of the student -->
+      </div>
+
+      <br><br>
+    </section>
+   
+  <!-- Delete section -->
+
+  <section id="delete-section">
+     <br>
+      
+     <div>
+        <h1>
+            Delete Student Record
+        </h1>
+     </div>
+     <br>
+
+     <p>
+        In this section you can delete the student record
+     </p>
+     <br>
+
+     
+        <p>
+            Enter the name to delete:
+        </p>
+        <br>
+
+        <form id="delete-section-form">
+            <label for="delete_name">
+                Name:
+            </label>
+            <input type="text" id="delete-section-input"  required>
+        </form>
+     
+      <br>
+
+      <div id="delete-section-buttons">
+        <input type="button" value="Clear" class="delete-section-button" id="delete-section-button-clear">
+        <input type="button" value="Delete" class="delete-section-button" id="delete-section-button-delete">
+      </div>
+     <br><br>
+  </section>
+
+  <!-- Summary Section -->
+
+      <section id="summary">
+          <div id="summary-head">
+                <h1>Summary of Student Record</h1>
+        </div>
+        <br>
+
+        <p>
+            This is the summary fo the studnet records
+        </p>
+        <br>
+
+          <div id="summary-grid">
+                <div id="summary-average">
+                    <p>
+                      These are the Top 5 average marks:
+                    </p>
+
+                </div>
+                 
+
+                <div id="summary-highest-marks">
+                     <p>
+                        These are the top 5 highest marks in the record:
+                     </p>
+                     
+                </div>
+                
+
+                <div id="summary-top-courses">
+                    <p>
+                        These are the top courses choosen by students:
+                    </p>
+                </div>
+          </div>
+          <br>
+          <br>
+      </section>
+
+    <!-- Import  and Export -->
+
+    <section id="import-export">
+          
+        <div id="import">
+                <div>
+                    <h1>
+                        Import Json
+                    </h1>
+                </div>
+                <br>
+
+                <p>
+                    Here you can import the JSON:
+                </p>
+                <br>
+
+                <div >
+                        <input type="button" value="Import" id="import-button" class="import-buttons">
+                </div>
+
+
+        </div>
+
+        <div id="export">
+                
+              <div>
+                <h1>
+                    Export Json
+                </h1>
+                 </div>
+                 <br>
+
+                <p>
+                    Here you can export Json:
+                </p>
+                 <br>
+
+                <div >
+                         <input type="button" value="Export" id="export-button" class="export-buttons">
+                </div>
+        </div>
+        <br>
+    </section>
     
+    <br>
+    <br>
+    <br>
+
+    <!-- Footer -->
+    <footer id="footer">
+       <p>
+         @This is the simple student record website
+       </p>
+    </footer>
+        <br>
+       <br>
+       <br>
 
 </body>
 </html>
