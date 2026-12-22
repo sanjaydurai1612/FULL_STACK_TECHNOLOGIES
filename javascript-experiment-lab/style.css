@@ -4,8 +4,8 @@
   --text: #172033;
   --text-hover:white;
   --primary: #4F46E5;
- --primary-hover: #4338CA;
-
+  --primary-hover: #4338CA;
+  --text-size:16px;
 }
 *{
   margin:0;
@@ -63,3 +63,44 @@ ul{
 }
 
 /* Add section css   */
+
+#add-section{
+    margin: 20px;
+    font-size: var(--text-size);
+    box-shadow: 5px 5px 5px 5px grey;
+    padding: 15px;
+    border-radius: 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#add-section-input-form{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.add-section-input{
+    height: 20px;
+    width: 100%;
+    padding:2px;
+    border-radius: 8px;
+}
+
+#add-section-input-form-buttons{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.add-section-input-form-button{
+    padding: 10px;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    border-radius: 8px;
+}
+
