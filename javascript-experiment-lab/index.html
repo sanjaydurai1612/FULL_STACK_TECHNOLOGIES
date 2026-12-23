@@ -1,246 +1,260 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>javascript-experiment-lab</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <!-- Navigation bar -->
     <div id="nav">
-        <div id="nav-head">
-            <h2>Student Record</h2>
-        </div>
-        <ul id="nav-ul">
-            <li> <a href="#Add">Add </a> </li>
-            <li> <a href="#Search">Search </a> </li>
-            <li> <a href="#Delete">Delete </a></li>
-            <li> <a href="#Summary">Summary </a></li>
-            <li> <a href="#Export">Export </a></li>
-            <li> <a href="#Import">
-                Import </a></li>
-        </ul>
+      <div id="nav-head">
+        <h2>Student Record</h2>
+      </div>
+      <ul id="nav-ul">
+        <li><a href="#Add">Add </a></li>
+        <li><a href="#Search">Search </a></li>
+        <li><a href="#Delete">Delete </a></li>
+        <li><a href="#Summary">Summary </a></li>
+        <li><a href="#Export">Export </a></li>
+        <li><a href="#Import"> Import </a></li>
+      </ul>
     </div>
 
     <!-- Add section  -->
-     <br><br><br>
+    <br /><br /><br />
 
     <section id="add-section">
+      <div id="add-section-head">
+        <h1>Add Student Record</h1>
+      </div>
 
-        <div id="add-section-head">
-           <h1> Add Student Record</h1>
-        </div>
+      <br />
 
-        <br>
-
-        <div id="add-section-para">
+      <div id="add-section-para">
         <p>This is the section where you can add the student record</p>
+      </div>
+
+      <br />
+
+      <div id="add-section-input">
+        <p>Enter the details of the student:</p>
+
+        <form id="add-section-input-form">
+          <br />
+          <label for="name"> Name: </label>
+          <input
+            type="text"
+            class="add-section-input"
+            id="add-section-input-form-name"
+            placeholder="Ex:Ram"
+            required
+          />
+          <br />
+
+          <label for="subject"> Subject: </label>
+          <input
+            type="text"
+            class="add-section-input"
+            id="add-section-input-form-subject"
+            placeholder="Ex:Computer Science"
+            required
+          />
+          <br />
+
+          <label for="marks"> Marks: </label>
+          <input
+            type="number"
+            class="add-section-input"
+            id="add-section-input-form-marks"
+            placeholder="Ex:75"
+            required
+          />
+          <br />
+        </form>
+
+        <div id="add-section-input-form-buttons">
+          <input
+            class="add-section-input-form-button"
+            type="button"
+            value="Clear"
+          />
+          <input
+            class="add-section-input-form-button"
+            type="button"
+            value="Add"
+          />
         </div>
-        
-        <br>
-
-        <div id="add-section-input">
-            <p>
-               Enter the details of the student:
-            </p>
-
-            <form id="add-section-input-form">
-                <br>
-                <label for="name">
-                    Name:
-                </label>
-                <input type="text" class="add-section-input" id="add-section-input-form-name" placeholder="Ex:Ram"  required >
-                <br>
-
-                <label for="subject">
-                    Subject:
-                </label>
-                <input type="text" class="add-section-input"   id="add-section-input-form-subject" placeholder="Ex:Computer Science" required>
-                <br>
-
-                <label for="marks">
-                    Marks:
-                </label>
-                <input type="number" class="add-section-input" id="add-section-input-form-marks" placeholder="Ex:75" required >
-                <br>
-            </form>
-
-            <div id="add-section-input-form-buttons">
-                <input class="add-section-input-form-button" type="button" value="Clear">
-                <input class="add-section-input-form-button" type="button" value="Add">
-            </div>
-        </div>
-        <br><br>
+      </div>
+      <br /><br />
     </section>
-
-
 
     <!-- Search section -->
     <section id="search-section">
-        <br>
-        <div id="search-section-head">
-              <h1>
-                <!-- Search Section -->
+      <br />
+      <div id="search-section-head">
+        <h1>
+          <!-- Search Section -->
 
-                delete-section-button
-              </h1>
-        </div>
-        <br>
-        <p>
-            In this section , you can search for the student
-        </p>
-       <br> 
-        <div id="search-section-search">
-                 <input type="search" placeholder="search..." id="search-section-input">
-        </div>
-        <br>
+           Search Students
+        </h1>
+      </div>
+      <br />
+      <p>In this section , you can search for the student</p>
+      <br />
+      <div id="search-section-search">
+        <input
+          type="search"
+          placeholder="search..."
+          id="search-section-input"
+        />
+      </div>
+      <br />
 
-      <div id="search-section-display">  
+      <div id="search-section-display">
         <!-- This is for the display of the student -->
+         <table id="search-section-display-table">
+            <caption><h1>Students</h1></caption><br>
+            <thead>
+              <tr>
+                     <th>Names</th>
+                     <th>Marks</th>
+                     <th>Department</th>
+              </tr>
+            </thead>
+            <tbody>
+
+            </tbody>
+         </table>
       </div>
 
-      <br><br>
+      <br /><br />
     </section>
-   
-  <!-- Delete section -->
 
-  <section id="delete-section">
-     <br>
-      
-     <div>
-        <h1>
-            Delete Student Record
-        </h1>
-     </div>
-     <br>
+    <!-- Delete section -->
 
-     <p>
-        In this section you can delete the student record
-     </p>
-     <br>
+    <section id="delete-section">
+      <br />
 
-     
-        <p>
-            Enter the name to delete:
-        </p>
-        <br>
+      <div>
+        <h1>Delete Student Record</h1>
+      </div>
+      <br />
 
-        <form id="delete-section-form">
-            <label for="delete_name">
-                Name:
-            </label>
-            <input type="text" id="delete-section-input"  required>
-        </form>
-     
-      <br>
+      <p>In this section you can delete the student record</p>
+      <br />
+
+      <p>Enter the name to delete:</p>
+      <br />
+
+      <form id="delete-section-form">
+        <label for="delete_name"> Name: </label>
+        <input type="text" id="delete-section-input" required />
+      </form>
+
+      <br />
 
       <div id="delete-section-buttons">
-        <input type="button" value="Clear" class="delete-section-button" id="delete-section-button-clear">
-        <input type="button" value="Delete" class="delete-section-button" id="delete-section-button-delete">
+        <input
+          type="button"
+          value="Clear"
+          class="delete-section-button"
+          id="delete-section-button-clear"
+        />
+        <input
+          type="button"
+          value="Delete"
+          class="delete-section-button"
+          id="delete-section-button-delete"
+        />
       </div>
-     <br><br>
-  </section>
+      <br /><br />
+    </section>
 
-  <!-- Summary Section -->
+    <!-- Summary Section -->
 
-      <section id="summary">
-          <div id="summary-head">
-                <h1>Summary of Student Record</h1>
+    <section id="summary">
+      <div id="summary-head">
+        <h1>Summary of Student Record</h1>
+      </div>
+      <br />
+
+      <p>This is the summary fo the studnet records</p>
+      <br />
+
+      <div id="summary-grid">
+        <div id="summary-average">
+          <p>These are the Top 5 average marks:</p>
         </div>
-        <br>
 
-        <p>
-            This is the summary fo the studnet records
-        </p>
-        <br>
+        <div id="summary-highest-marks">
+          <p>These are the top 5 highest marks in the record:</p>
+        </div>
 
-          <div id="summary-grid">
-                <div id="summary-average">
-                    <p>
-                      These are the Top 5 average marks:
-                    </p>
-
-                </div>
-                 
-
-                <div id="summary-highest-marks">
-                     <p>
-                        These are the top 5 highest marks in the record:
-                     </p>
-                     
-                </div>
-                
-
-                <div id="summary-top-courses">
-                    <p>
-                        These are the top courses choosen by students:
-                    </p>
-                </div>
-          </div>
-          <br>
-          <br>
-      </section>
+        <div id="summary-top-courses">
+          <p>These are the top courses choosen by students:</p>
+        </div>
+      </div>
+      <br />
+      <br />
+    </section>
 
     <!-- Import  and Export -->
 
     <section id="import-export">
-          
-        <div id="import">
-                <div>
-                    <h1>
-                        Import Json
-                    </h1>
-                </div>
-                <br>
-
-                <p>
-                    Here you can import the JSON:
-                </p>
-                <br>
-
-                <div >
-                        <input type="button" value="Import" id="import-button" class="import-buttons">
-                </div>
-
-
+      <div id="import">
+        <div>
+          <h1>Import Json</h1>
         </div>
+        <br />
 
-        <div id="export">
-                
-              <div>
-                <h1>
-                    Export Json
-                </h1>
-                 </div>
-                 <br>
+        <p>Here you can import the JSON:</p>
+        <br />
 
-                <p>
-                    Here you can export Json:
-                </p>
-                 <br>
-
-                <div >
-                         <input type="button" value="Export" id="export-button" class="export-buttons">
-                </div>
+        <div>
+          <input
+            type="button"
+            value="Import"
+            id="import-button"
+            class="import-buttons"
+          />
         </div>
-        <br>
+      </div>
+
+      <div id="export">
+        <div>
+          <h1>Export Json</h1>
+        </div>
+        <br />
+
+        <p>Here you can export Json:</p>
+        <br />
+
+        <div>
+          <input
+            type="button"
+            value="Export"
+            id="export-button"
+            class="export-buttons"
+          />
+        </div>
+      </div>
+      <br />
     </section>
-    
-    <br>
-    <br>
-    <br>
+
+    <br />
+    <br />
+    <br />
 
     <!-- Footer -->
     <footer id="footer">
-       <p>
-         @This is the simple student record website
-       </p>
+      <p>@This is the simple student record website</p>
     </footer>
-        <br>
-       <br>
-       <br>
+    <br />
+    <br />
+    <br />
+  </body>
 
-</body>
+  <script src="script.js"></script>
 </html>
